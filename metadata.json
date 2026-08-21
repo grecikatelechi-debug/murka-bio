@@ -1,0 +1,6 @@
+{
+  "name": "PawLink - Bio & Analytics",
+  "description": "Pagina Link-in-Bio premium per community di gatti, creator di contenuti, link di affiliazione, prodotti digitali e analisi dettagliata del traffico e dei click.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
